@@ -1,6 +1,7 @@
 name: Synthetic smoke test
 on:
   push:
+    branches: [main]
   pull_request:
 jobs:
   smoke:
