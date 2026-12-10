@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this prototype, please cite the software and check data-source terms."
+type: software
+title: "Automotive Fault Detection Prototype"
+authors:
+  - family-names: Bruno
+    given-names: Arnon
+repository-code: "https://github.com/arnonbruno/doctorie"
